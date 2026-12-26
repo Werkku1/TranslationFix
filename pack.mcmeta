@@ -1,0 +1,26 @@
+{
+    "pack":{
+        "description":[
+            {"color":"gold","text":"Fixes some missing translate keys."},
+            "\n",
+            {"color":"gray","text":"Works from 1.21.11 to 26.4+"},
+            "\n",
+            {"color":"dark_gray","translate":"Made by %s","with":[
+                {"color":"white","translate":"%s %s","with":[
+                    {"player":{"id":[-242969831,650332689,-2138844115,-57027104]}},
+                    [
+                        {"color":"#FFFFFF","text":"W"},
+                        {"color":"#DDFFFF","text":"e"},
+                        {"color":"#BBFFFF","text":"r"},
+                        {"color":"#99FFFF","text":"k"},
+                        {"color":"#77FFFF","text":"k"},
+                        {"color":"#55FFFF","text":"u"}
+                    ]
+                ]}
+            ]}
+        ],
+        "pack_format":97,
+        "min_format":70,
+        "max_format":104
+    }
+}
